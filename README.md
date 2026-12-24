@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi all, I'm BadgerGarcia
 
-<!--
-**BadgerGarcia/BadgerGarcia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student · Prototyping little ideas
 
-Here are some ideas to get you started:
+I'm a CS student. Talk is cheap, show me the code. Writing from Shenzhen China.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## On my radar
+
+- Python
+- open source
+
+## Who am I
+
+- 🔭 Currently building a self-hosted dashboard
+- 🗣️ Native Hungarian, fluent Danish
+
+## When I'm not coding
+
+- Into pixel art
+- Usually outside when the weather cooperates
+
+## Toolbox
+
+- C & Linux
+- C#
+- OCaml
+- Python & PyTorch
+- Kotlin & Android
+- SQL
+- JavaScript & React
